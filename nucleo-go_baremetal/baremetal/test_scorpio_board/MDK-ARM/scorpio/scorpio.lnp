@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"scorpio\startup_stm32f207xx.o"
+"scorpio\main.o"
+"scorpio\stm32f2xx_it.o"
+"scorpio\stm32f2xx_hal_msp.o"
+"scorpio\stm32f2xx_hal_timebase_tim.o"
+"scorpio\stm32f2xx_hal_tim.o"
+"scorpio\stm32f2xx_hal_tim_ex.o"
+"scorpio\stm32f2xx_hal_crc.o"
+"scorpio\stm32f2xx_hal.o"
+"scorpio\stm32f2xx_hal_rcc.o"
+"scorpio\stm32f2xx_hal_rcc_ex.o"
+"scorpio\stm32f2xx_hal_cortex.o"
+"scorpio\stm32f2xx_hal_flash.o"
+"scorpio\stm32f2xx_hal_flash_ex.o"
+"scorpio\stm32f2xx_hal_pwr.o"
+"scorpio\stm32f2xx_hal_pwr_ex.o"
+"scorpio\stm32f2xx_hal_gpio.o"
+"scorpio\stm32f2xx_hal_dma.o"
+"scorpio\stm32f2xx_hal_dma_ex.o"
+"scorpio\stm32f2xx_hal_exti.o"
+"scorpio\stm32f2xx_hal_i2c.o"
+"scorpio\system_stm32f2xx.o"
+--strict --scatter "scorpio\scorpio.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "scorpio.map" -o scorpio\scorpio.axf
