@@ -17,8 +17,23 @@
 #include "i2c_led.h"
 
 /*************************************************** static variables ****************************************************/
-static I2C_HandleTypeDef hi2c1;
-
+static I2C_HandleTypeDef hi2c1 = {
+    .Instance = I2C2,
+    .Init = {
+        .Timing           = 0x30909DEC,
+        .OwnAddress1      = 0,
+        .AddressingMode   = I2C_ADDRESSINGMODE_7BIT,
+        .DualAddressMode  = I2C_DUALADDRESS_DISABLE,
+        .OwnAddress2      = 0,
+        .OwnAddress2Masks = I2C_OA2_NOMASK,
+        .GeneralCallMode  = I2C_GENERALCALL_DISABLE,
+        .NoStretchMode    = I2C_NOSTRETCH_DISABLE
+    },
+	.ErrorCode = HAL_I2C_ERROR_NONE,
+  .State = HAL_I2C_STATE_READY,
+  .PreviousState = HAL_I2C_MODE_NONE,
+  .Mode = HAL_I2C_MODE_NONE,
+};
 /**************************************************** global variables ***************************************************/
 
 /**************************************************** function prototypes ************************************************/

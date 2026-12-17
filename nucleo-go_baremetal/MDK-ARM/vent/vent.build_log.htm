@@ -21,17 +21,26 @@ Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.1.0.0
 Dialog DLL:      TARMCM1.DLL V1.14.6.0
  
 <h2>Project:</h2>
-F:\Vetri\1.git\vent\MDK-ARM\vent.uvprojx
+F:\Vetri\1.git\extra_curricular\vetri_git\Firmware\nucleo-go_baremetal\MDK-ARM\vent.uvprojx
 Project File Date:  11/20/2026
 
 <h2>Output:</h2>
 *** Using Compiler 'V5.06 update 7 (build 960)', folder: 'F:\keil\ARM\ARMCC\Bin'
 Build target 'vent'
-compiling i2c_led.c...
+compiling main.c...
+../Core/Src/main.c(127): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "char *restrict"
+  		sprintf(buff, "ADC VALUE :  %d \n", adc_val);
+../Core/Src/main.c(128): warning:  #167-D: argument of type "uint8_t *" is incompatible with parameter of type "const char *"
+  		HAL_UART_Transmit(&hlpuart1, buff, strlen(buff), 1000);
+../Core/Src/main.c(459): warning:  #68-D: integer conversion resulted in a change of sign
+  	i2c2.reg_def->CR1 &= ~1 << 0u;
+../Core/Src/main.c(245): warning:  #177-D: function "MX_I2C2_Init"  was declared but never referenced
+  static void MX_I2C2_Init(void)
+../Core/Src/main.c: 4 warnings, 0 errors
 linking...
-Program Size: Code=15692 RO-data=356 RW-data=24 ZI-data=2248  
+Program Size: Code=13756 RO-data=356 RW-data=104 ZI-data=2120  
 FromELF: creating hex file...
-"vent\vent.axf" - 0 Error(s), 0 Warning(s).
+"vent\vent.axf" - 0 Error(s), 4 Warning(s).
 
 <h2>Software Packages used:</h2>
 
@@ -54,7 +63,7 @@ Package Vendor: Keil
 
    * Component: ARM::CMSIS:CORE:5.6.0
       Include file:  CMSIS/Core/Include/tz_context.h
-Build Time Elapsed:  00:00:12
+Build Time Elapsed:  00:00:11
 </pre>
 </body>
 </html>

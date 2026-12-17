@@ -1,7 +1,7 @@
 Dependencies for Project 'vent', Target 'vent': (DO NOT MODIFY !)
 CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
 F (startup_stm32g0b1xx.s)(0x6AFEF336)(--cpu Cortex-M0+ -g --apcs=interwork -I.\RTE\_vent-IF:\keil\keil_packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include--pd "__UVISION_VERSION SETA 538" --pd "_RTE_ SETA 1" --pd "STM32G0B1xx SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32g0b1xx.lst --xref -o vent\startup_stm32g0b1xx.o --depend vent\startup_stm32g0b1xx.d)
-F (../Core/Src/main.c)(0x6B0047D0)(--c99 -c --cpu Cortex-M0+ -g -O2 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G0xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_vent-IF:\keil\keil_packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32G0B1xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G0B1xx-o vent\main.o --omf_browse vent\main.crf --depend vent\main.d)
+F (../Core/Src/main.c)(0x6B15ADA3)(--c99 -c --cpu Cortex-M0+ -g -O2 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G0xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_vent-IF:\keil\keil_packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32G0B1xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G0B1xx-o vent\main.o --omf_browse vent\main.crf --depend vent\main.d)
 I (../Core/Inc/main.h)(0x6AF7053D)
 I (../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal.h)(0x6AB4CB66)
 I (../Core/Inc/stm32g0xx_hal_conf.h)(0x6AF7053D)
@@ -125,7 +125,7 @@ I (../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal_spi.h)(0x6AB4CB66)
 I (../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal_spi_ex.h)(0x6AB4CB66)
 I (../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal_uart.h)(0x6AB4CB66)
 I (../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal_uart_ex.h)(0x6AB4CB66)
-F (..\Core\Src\i2c_led.c)(0x6B004BDF)(--c99 -c --cpu Cortex-M0+ -g -O2 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G0xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_vent-IF:\keil\keil_packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32G0B1xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G0B1xx-o vent\i2c_led.o --omf_browse vent\i2c_led.crf --depend vent\i2c_led.d)
+F (..\Core\Src\i2c_led.c)(0x6B15AC82)(--c99 -c --cpu Cortex-M0+ -g -O2 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc -I ../Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32G0xx/Include -I ../Drivers/CMSIS/Include-I.\RTE\_vent-IF:\keil\keil_packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32G0B1xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32G0B1xx-o vent\i2c_led.o --omf_browse vent\i2c_led.crf --depend vent\i2c_led.d)
 I (../Core/Inc/i2c_led.h)(0x6B003170)
 I (../Core/Inc/main.h)(0x6AF7053D)
 I (../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal.h)(0x6AB4CB66)
